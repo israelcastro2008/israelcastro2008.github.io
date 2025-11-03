@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Personal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Bienvenidos a mi página personal</h1>
+        <p>Israel Castro - Estudiante | 16 años</p>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#presentacion">Presentación</a></li>
+            <li><a href="#intereses">Intereses</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="card">
+        <h2>Sobre Mí</h2>
+        <p>Hola, soy <strong>Israel Castro</strong>, tengo 16 años y soy estudiante de tercero de bachillerato.  
+        Me apasiona la tecnología, el diseño, la música y el deporte.  
+        Mi objetivo es seguir aprendiendo y crear proyectos interesantes.</p>
+    </section>
+
+    <section id="presentacion" class="card">
+        <h2>Presentación</h2>
+        <p>Actualmente estudio en la <strong>Unidad Educativa Cayambe</strong>.  
+        Me considero una persona creativa, responsable y con ganas de superarme.  
+        Este es un espacio donde muestro un poco sobre mí y mis intereses.</p>
+    </section>
+    <section id="intereses" class="card">
+        <h2>Mis Intereses</h2>
+        <ul class="intereses-lista">
+            <li>Jugar fútbol</li>
+            <li>Escuchar música</li>
+            <li>Diseño de moda</li>
+            <li>Programación y diseño web</li>
+            <li>Tecnología</li>
+        </ul>
+    </section>
+
+    <section id="galeria" class="card">
+        <h2>Galería</h2>
+        <div class="galeria-grid">
+            <img src="80d549ae421db14f1c0150bf15d45254.jpg" alt="Foto 1">
+            <img src="3cfc4a9f-b76a-438c-bdb3-364fdfd8aa7e.jpg" alt="foto 2">
+            <img src="5548572f040a9f940389b3e467f99288.jpg" alt="Foto 3">
+            <img src="eea5e1c4-e445-4256-b00a-2c20985a5357.jpg" alt="Foto 4">
+            <img src="e4a7de96593278ce3d550ed8671fc56a.jpg" alt="Foto 5">
+            <img src="descarga.png" alt="Foto 6">
+            <img src="8102b004-cc77-4221-ae5f-015790aa2e66.jpg" alt="foto 7">
+        
+        </div>
+    </section>
+    <div id="sfc21yqqje1gy91ypl546yqujhnny9pfzu6"></div><script type="text/javascript" src="https://counter1.optistats.ovh/private/counter.js?c=21yqqje1gy91ypl546yqujhnny9pfzu6&down=async" async></script><noscript><a href="https://www.contadorvisitasgratis.com" title="contador de visitas com"><img src="https://counter1.optistats.ovh/private/contadorvisitasgratis.php?c=21yqqje1gy91ypl546yqujhnny9pfzu6" border="0" title="contador de visitas com" alt="contador de visitas com"></a></noscript>
+    
+    <inframe><iframe width="300" height="250" src="https://www.youtube.com/embed/UaMBtjxvuMA" title="Los Hermanos | Hola Soy German" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></inframe>
+    <iframe width="300" height="250" src="https://www.youtube.com/embed/lj1YWZBFszc" title="Yo Ya Estoy: Colegio | enchufetv" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="300" height="250" src="https://www.youtube.com/embed/hbdA-khfjKo" title="GTA V | Momentos Divertidos #3 (Funny Moments) (GTA 5)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <section id="contacto" class="card">
+        <h2>Contacto</h2>
+        <p><a href="israelbcc@gmail.com">
+            <p>israelbcc@gmail.com</p>
+            
+        </a></p>
+    </section>
+    <!-- Botón para subir arriba -->
+<button id="btnSubir" title="Volver arriba">⬆</button>
+
+<script>
+    // Mostrar u ocultar el botón al hacer scroll
+    window.onscroll = function() {
+        const btn = document.getElementById("btnSubir");
+        if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+            btn.style.display = "block";
+        } else {
+            btn.style.display = "none";
+        }
+    };
+
+    // Subir suavemente al principio
+    document.getElementById("btnSubir").addEventListener("click", function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+</script>
+
+
+    <footer>
+        <p>&copy; 2025 Israel Castro</p>
+    </footer>
+</body>
+</html>
